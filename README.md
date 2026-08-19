@@ -1,0 +1,1 @@
+The project is intended to teach me the basics of HTML
